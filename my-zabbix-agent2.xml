@@ -4,6 +4,14 @@
   <Repository>zabbix/zabbix-agent2:latest</Repository>
   <Registry>https://hub.docker.com/r/zabbix/zabbix-agent</Registry>
   <Branch>
+    <Tag>alpine-8.0-latest</Tag>
+    <TagDescription>version 8.0 LTS</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>alpine-7.4-latest</Tag>
+    <TagDescription>version 7.4</TagDescription>
+  </Branch>
+  <Branch>
     <Tag>alpine-7.0-latest</Tag>
     <TagDescription>version 7.0 LTS</TagDescription>
   </Branch>
@@ -31,7 +39,7 @@ Please view the guide available on the forums.   </Overview>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
-  <Date>2026-10-15</Date>
+  <Date>2026-11-19</Date>
   <DonateText/>
   <DonateLink/>
   <Description>This container is just official Zabbix Agent image. Any Zabbix Server configuration/setup will need to be completed by yourself.   
